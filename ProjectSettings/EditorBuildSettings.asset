@@ -5,10 +5,10 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/miya/scene/Stage1.unity
     guid: 522ceb3eff7f91f4dbf36f63f6f36edb
-  - enabled: 1
+  - enabled: 0
     path: Assets/miya/scene/GoalScene.unity
     guid: 944014a9442742b49bb1e40fdee15293
   m_configObjects:

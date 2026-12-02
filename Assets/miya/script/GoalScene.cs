@@ -14,6 +14,7 @@ public class GoalScene : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+#if false
         if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             if (GameManager.Instance != null)
@@ -24,5 +25,6 @@ public class GoalScene : MonoBehaviour
             //ゲームシーンへ遷移
             SceneManager.LoadScene(nextSceneName);
         }
+#endif
     }
 }
