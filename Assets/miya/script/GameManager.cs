@@ -50,7 +50,7 @@ public class GameManager : MonoBehaviour
     {
         if (Is_Goal) return;
 
-        Debug.Log("ClearGame");
+        //Debug.Log("ClearGame");
 
         Is_Goal = true;
 

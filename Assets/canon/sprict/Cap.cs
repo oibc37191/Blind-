@@ -31,7 +31,7 @@ public class Cap : MonoBehaviour
 
             transform.localScale = new Vector3(newScale_x, ScaleY, newScale_z);
             //transform.localPosition = new Vector3(newPositionX, 0f, 0f);
-            Debug.Log("大きさ Y" + ScaleY);
+            //Debug.Log("大きさ Y" + ScaleY);
         }
 
         //大きさを元に戻していく

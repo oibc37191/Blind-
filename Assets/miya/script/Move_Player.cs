@@ -277,7 +277,7 @@ public class Move_Player : MonoBehaviour
     }
     private void ReleaseCup()
     {
-        Debug.Log("ReleaseCup");
+        //Debug.Log("ReleaseCup");
 
         if (currentCup != null)
         {

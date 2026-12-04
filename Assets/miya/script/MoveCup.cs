@@ -82,7 +82,7 @@ public class MoveCup : MonoBehaviour
                 RigidbodyConstraints.FreezeRotationY |
                 RigidbodyConstraints.FreezeRotationZ;
 
-            Debug.Log("コップを掴んだ");
+            //Debug.Log("コップを掴んだ");
         }
         else
         {
@@ -100,7 +100,7 @@ public class MoveCup : MonoBehaviour
                 RigidbodyConstraints.FreezeRotationY |
                 RigidbodyConstraints.FreezeRotationZ;
 
-            Debug.Log("コップを離した");
+            //Debug.Log("コップを離した");
         }
     }
 
@@ -108,16 +108,33 @@ public class MoveCup : MonoBehaviour
     {
         return grabbed;
     }
+
     private void OnTriggerEnter(Collider other)
     {
        
-        Debug.Log("Hit : " + other.name);
+        //Debug.Log("Hit : " + other.name);
+
+#if false
+        //デバッグ用
+        //プレイヤーに当たったら非表示にする
+        if(other.CompareTag("Player"))
+        {
+            Debug.Log("Player");
+
+            gameObject.SetActive(false);
+        }
+#endif
 
         if (other.CompareTag("Goal"))
         {
-            Debug.Log("Goal!");
+            //Debug.Log("Goal!");
 
-            GameManager.Instance.ClearGame();
+            gameObject.SetActive(false);
+
+            //放す
+            SetGrabbed(false,null);
+
+            //GameManager.Instance.ClearGame();
         }
-}
+    }
 }

@@ -1,5 +1,51 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &14596887281707887
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4458709073730037672}
+  - component: {fileID: 2165688153350462107}
+  m_Layer: 0
+  m_Name: CupManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4458709073730037672
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14596887281707887}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -52.9, y: 14.2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4680045688641351376}
+  m_Father: {fileID: 7739505697845127343}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2165688153350462107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14596887281707887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6e67e4c78dede549a889f3db1cb2c4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CupManager
+  Revival_Timer: 10
 --- !u!1 &5157300654837192850
 GameObject:
   m_ObjectHideFlags: 0
@@ -270,6 +316,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3278bf7e4499896459ab402275366c55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Goal
+  nextSceneName: Stage1
 --- !u!1 &8256267972217212055
 GameObject:
   m_ObjectHideFlags: 0
@@ -304,8 +351,8 @@ Transform:
   - {fileID: 4343386097125603406}
   - {fileID: 7607163712975717341}
   - {fileID: 2600842945333609529}
-  - {fileID: 4680045688641351376}
   - {fileID: 7145053384670081466}
+  - {fileID: 4458709073730037672}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &44450560944574440
@@ -654,23 +701,35 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 7739505697845127343}
+    m_TransformParent: {fileID: 4458709073730037672}
     m_Modifications:
     - target: {fileID: 7650682928546475913, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
       propertyPath: m_Name
       value: Cup
       objectReference: {fileID: 0}
     - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -50.8
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 13.72
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
       propertyPath: m_LocalRotation.w
@@ -699,6 +758,10 @@ PrefabInstance:
     - target: {fileID: 8131646965130741348, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8992805207203498042, guid: c87373818bfa30245bcd9096cc08e680, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

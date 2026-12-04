@@ -48,7 +48,7 @@ public class StemGrow : MonoBehaviour
 
         //*** 確認 ***//
         if (Blind == null)
-            Debug.Log("Blind = null");
+            //Debug.Log("Blind = null");
 
         if (Sun_Light == null)
             Debug.Log("Light = null");
