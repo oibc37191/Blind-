@@ -10,6 +10,7 @@ TagManager:
   - Flower
   - Cup
   - Goal
+  - Target
   layers:
   - Default
   - TransparentFX
